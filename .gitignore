@@ -1,0 +1,23 @@
+# Local contributor notes and scratch (not shared)
+CLAUDE.md
+commands.txt
+claude.txt
+old/
+accuracy_issue/
+heat_map_example.jpg
+
+# Optional personal fonts - used in preference to Open Sans when present.
+# Never commit these: most fonts may not be redistributed.
+**/fonts/local/
+
+# Runtime state and caches
+last_settings.json
+current_asset.step
+carousel_state.json
+instruments_cache.json
+price_history.json
+
+# Python
+__pycache__/
+*.pyc
+venv/

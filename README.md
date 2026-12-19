@@ -11,16 +11,17 @@ A third-party plugin for [InkyPi](https://github.com/fatihak/InkyPi).
 ## Install
 
 ```bash
-inkypi plugin install stock_carousel https://github.com/Iancarp01/InkyPi-Stock-Carousel
+sudo inkypi plugin install stock_carousel https://github.com/Iancarp01/InkyPi-Stock-Carousel
 ```
 
-This also installs the Python packages the plugin needs and restarts InkyPi.
+Run this on the Pi. It also installs the Python packages the plugin needs and
+restarts InkyPi. `sudo` is needed because InkyPi's Python environment belongs to root.
 
 - **Update:** run the same command again. It replaces the plugin folder, which
   resets the carousel position (`carousel_state.json`), so rotation
   restarts from the first stock.
   Your playlists and settings saved in InkyPi are kept.
-- **Uninstall:** `inkypi plugin uninstall stock_carousel`
+- **Uninstall:** `sudo inkypi plugin uninstall stock_carousel`
 
 ## External services
 
